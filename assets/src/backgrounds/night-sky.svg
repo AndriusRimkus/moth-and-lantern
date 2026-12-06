@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="night-sky-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14112b"/>
+      <stop offset=".58" stop-color="#1b1f4a"/>
+      <stop offset="1" stop-color="#2b3270"/>
+    </linearGradient>
+    <radialGradient id="night-sky-moon-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff6d6" stop-opacity=".72"/>
+      <stop offset=".48" stop-color="#ffd76a" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ffd76a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="night-sky-moon" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#fff6d6"/>
+      <stop offset="1" stop-color="#ffd76a"/>
+    </radialGradient>
+  </defs>
+  <rect id="sky" width="960" height="540" fill="url(#night-sky-sky)"/>
+  <g id="stars" fill="#fff6d6">
+    <circle cx="48" cy="54" r="1.5"/><circle cx="92" cy="119" r="2"/><circle cx="132" cy="76" r="1"/>
+    <circle cx="171" cy="164" r="1.5"/><circle cx="218" cy="45" r="1.2"/><circle cx="255" cy="126" r="2"/>
+    <circle cx="302" cy="83" r="1.3"/><circle cx="349" cy="151" r="1"/><circle cx="394" cy="57" r="1.7"/>
+    <circle cx="438" cy="111" r="1.2"/><circle cx="485" cy="35" r="2"/><circle cx="526" cy="169" r="1.4"/>
+    <circle cx="574" cy="91" r="1"/><circle cx="619" cy="48" r="1.6"/><circle cx="660" cy="139" r="2"/>
+    <circle cx="704" cy="66" r="1.2"/><circle cx="861" cy="44" r="1.5"/><circle cx="910" cy="121" r="2"/>
+    <circle cx="29" cy="213" r="1"/><circle cx="78" cy="267" r="1.7"/><circle cx="124" cy="221" r="1.2"/>
+    <circle cx="196" cy="291" r="2"/><circle cx="239" cy="207" r="1.5"/><circle cx="285" cy="255" r="1"/>
+    <circle cx="332" cy="202" r="1.8"/><circle cx="381" cy="282" r="1.3"/><circle cx="427" cy="226" r="2"/>
+    <circle cx="474" cy="307" r="1.2"/><circle cx="516" cy="238" r="1.5"/><circle cx="562" cy="290" r="1"/>
+    <circle cx="608" cy="211" r="2"/><circle cx="651" cy="274" r="1.3"/><circle cx="696" cy="232" r="1.7"/>
+    <circle cx="742" cy="295" r="1"/><circle cx="811" cy="225" r="1.5"/><circle cx="858" cy="278" r="2"/>
+    <circle cx="914" cy="217" r="1.2"/><circle cx="941" cy="319" r="1.5"/>
+  </g>
+  <g id="warm-stars" fill="#ffd76a">
+    <circle cx="66" cy="154" r="1"/><circle cx="151" cy="27" r="1.5"/><circle cx="276" cy="176" r="1"/>
+    <circle cx="370" cy="121" r="1.5"/><circle cx="458" cy="190" r="1"/><circle cx="549" cy="63" r="1.5"/>
+    <circle cx="637" cy="185" r="1"/><circle cx="723" cy="176" r="1.5"/><circle cx="882" cy="174" r="1"/>
+    <circle cx="109" cy="321" r="1.5"/><circle cx="311" cy="331" r="1"/><circle cx="589" cy="332" r="1.5"/>
+  </g>
+  <g id="moon">
+    <circle cx="790" cy="105" r="88" fill="url(#night-sky-moon-halo)"/>
+    <circle cx="790" cy="105" r="42" fill="url(#night-sky-moon)"/>
+    <ellipse cx="775" cy="91" rx="8" ry="5" fill="#ffd76a" opacity=".55"/>
+    <circle cx="807" cy="116" r="6" fill="#f5a442" opacity=".28"/>
+    <circle cx="781" cy="126" r="4" fill="#f5a442" opacity=".22"/>
+  </g>
+  <path id="far-hills" d="M0 419V385c63-46 127-48 197-9 62-69 145-73 220-12 75-45 147-40 213 14 82-74 179-66 251 8 30-17 55-22 79-19v173H0z" fill="#3e4a8f"/>
+  <path id="near-hills" d="M0 462v-39c81-57 167-48 235 19 75-79 180-84 264-7 77-50 167-41 230 22 73-58 159-59 231-9v92H0z" fill="#1f4a4f"/>
+  <g id="bottom-silhouettes" fill="#14112b">
+    <path d="M0 540v-34l12 15 3-37 8 35 13-23-2 33 18-21-5 32zm76 0 3-29 9 14 5-43 8 40 14-23-4 41zm83 0 7-45 8 31 12-17-2 31zm94 0 4-36 11 20 8-46 7 45 14-18-5 35zm111 0 7-40 8 22 7-51 9 49 14-24-3 44zm120 0 3-26 12 13 5-42 9 40 14-21-4 36zm108 0 8-53 8 38 14-26-4 41zm104 0 5-42 10 26 9-51 8 48 16-23-5 42zm126 0 3-29 10 13 5-44 10 41 13-18-4 37zm100 0 8-47 8 32 12-19v34z"/>
+    <path d="M45 514c0-15 8-24 17-28-1 12-6 22-17 28zm97-9c-10-7-13-17-11-28 9 5 14 15 11 28zm209 7c-12-5-17-15-17-26 11 4 17 13 17 26zm179-11c1-13 8-21 17-25-1 11-6 20-17 25zm224 11c-9-8-12-18-9-28 9 6 13 15 9 28zm132-6c1-12 7-20 16-24-1 11-6 19-16 24z"/>
+    <circle cx="62" cy="483" r="5"/><circle cx="132" cy="474" r="4"/><circle cx="335" cy="482" r="5"/>
+    <circle cx="548" cy="473" r="4"/><circle cx="745" cy="481" r="5"/><circle cx="904" cy="479" r="4"/>
+  </g>
+</svg>

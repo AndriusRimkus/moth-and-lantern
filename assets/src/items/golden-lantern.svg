@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="golden-lantern-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd76a" stop-opacity=".62"/>
+      <stop offset=".58" stop-color="#f5a442" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#d9692b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="golden-lantern-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6d6"/>
+      <stop offset=".55" stop-color="#ffd76a"/>
+      <stop offset="1" stop-color="#f5a442"/>
+    </linearGradient>
+  </defs>
+  <g id="halo">
+    <ellipse cx="32" cy="38" rx="27" ry="24" fill="url(#golden-lantern-halo)"/>
+  </g>
+  <g id="handle" fill="none" stroke="#14112b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 18c0-12 18-12 18 0"/>
+    <path d="M26 18c0-8 12-8 12 0" stroke="#f5a442"/>
+  </g>
+  <g id="lantern" stroke="#14112b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 21c-3 7-3 27 2 34h18c5-7 5-27 2-34z" fill="url(#golden-lantern-light)"/>
+    <path d="M20 20h24l3 5H17z" fill="#f5a442"/>
+    <path d="M20 55h24l-3 5H23z" fill="#d9692b"/>
+    <path d="M23 25v30M41 25v30" fill="none" stroke="#d9692b"/>
+    <path d="M32 25v30" fill="none" stroke="#f5a442"/>
+    <path d="M24 28c3-2 7-3 11-2" fill="none" stroke="#fff6d6"/>
+  </g>
+  <path id="tassel" d="M32 60v2" fill="none" stroke="#14112b" stroke-width="2" stroke-linecap="round"/>
+</svg>

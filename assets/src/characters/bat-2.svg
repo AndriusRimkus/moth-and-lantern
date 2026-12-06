@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <g id="wings" fill="#4a4560" stroke="#14112b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M25 34C17 35 9 40 3 48c5-1 8 2 9 6 3-4 7-3 10 0 0-5 2-9 5-12z"/>
+    <path d="M39 34c8 1 16 6 22 14-5-1-8 2-9 6-3-4-7-3-10 0 0-5-2-9-5-12z"/>
+    <path d="M21 41c-5 1-10 4-15 8M43 41c5 1 10 4 15 8" fill="none" stroke="#7d6aa8"/>
+  </g>
+  <g id="body" stroke="#14112b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="32" cy="42" rx="9" ry="15" fill="#4a4560"/>
+    <path d="M28 48c2 3 6 3 8 0" fill="none" stroke="#7d6aa8"/>
+    <g id="head">
+      <path d="M24 28l1-12 7 7 7-7 1 12" fill="#4a4560"/>
+      <circle cx="32" cy="30" r="10" fill="#4a4560"/>
+      <path d="M27 23c3-2 6-2 9 0" fill="none" stroke="#7d6aa8"/>
+    </g>
+    <g id="feet" fill="none">
+      <path d="M28 56l-3 4m11-4 3 4"/>
+    </g>
+  </g>
+  <g id="eyes">
+    <path d="M26 29l5 2-5 1zM38 29l-5 2 5 1z" fill="#e5484d" stroke="#14112b" stroke-width="1" stroke-linejoin="round"/>
+  </g>
+  <g id="fangs" fill="#fff6d6" stroke="#14112b" stroke-width="1" stroke-linejoin="round">
+    <path d="M28 36l3 1-2 4zM36 36l-3 1 2 4z"/>
+  </g>
+</svg>

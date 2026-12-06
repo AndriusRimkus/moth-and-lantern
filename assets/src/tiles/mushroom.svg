@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="mushroom-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd76a" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#f5a442" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="halo">
+    <ellipse cx="32" cy="37" rx="23" ry="15" fill="url(#mushroom-glow)"/>
+  </g>
+  <g id="stem" stroke="#14112b" stroke-width="2" stroke-linejoin="round">
+    <path d="M27 37c1 8 0 15-5 25h20c-5-10-6-17-5-25z" fill="#e8d8b8"/>
+    <path d="M28 42c2 2 5 2 7 1M27 57c3-2 7-2 10 0" fill="none" stroke="#b89ac9" stroke-linecap="round"/>
+  </g>
+  <g id="cap" stroke="#14112b" stroke-width="2" stroke-linejoin="round">
+    <path d="M8 37c3-17 15-26 25-26 12 0 21 9 23 26-10 5-37 5-48 0z" fill="#d9692b"/>
+    <path d="M10 36c12-4 34-4 44 0-5 7-37 8-44 0z" fill="#f5a442"/>
+    <path d="M15 28c3-8 9-12 16-14" fill="none" stroke="#f5a442" stroke-linecap="round"/>
+    <circle cx="25" cy="23" r="4" fill="#ffd76a"/>
+    <circle cx="41" cy="27" r="3" fill="#ffd76a"/>
+    <circle cx="36" cy="17" r="2.5" fill="#ffd76a"/>
+  </g>
+</svg>

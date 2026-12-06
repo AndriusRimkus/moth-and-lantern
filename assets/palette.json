@@ -1,0 +1,69 @@
+{
+  "name": "Moth & Lantern",
+  "colors": [
+    {
+      "role": "Outline / darkest ink",
+      "hex": "#14112b"
+    },
+    {
+      "role": "Night deep",
+      "hex": "#1b1f4a"
+    },
+    {
+      "role": "Night mid",
+      "hex": "#2b3270"
+    },
+    {
+      "role": "Night light / far hills",
+      "hex": "#3e4a8f"
+    },
+    {
+      "role": "Foliage dark",
+      "hex": "#1f4a4f"
+    },
+    {
+      "role": "Foliage mid",
+      "hex": "#2f6e6a"
+    },
+    {
+      "role": "Foliage light",
+      "hex": "#5a9e8f"
+    },
+    {
+      "role": "Glow core (near white)",
+      "hex": "#fff6d6"
+    },
+    {
+      "role": "Glow warm yellow",
+      "hex": "#ffd76a"
+    },
+    {
+      "role": "Amber",
+      "hex": "#f5a442"
+    },
+    {
+      "role": "Deep orange",
+      "hex": "#d9692b"
+    },
+    {
+      "role": "Moth fur / cream",
+      "hex": "#e8d8b8"
+    },
+    {
+      "role": "Moth wing dusty mauve",
+      "hex": "#b89ac9"
+    },
+    {
+      "role": "Wing shade",
+      "hex": "#7d6aa8"
+    },
+    {
+      "role": "Danger red (eyes, heart)",
+      "hex": "#e5484d"
+    },
+    {
+      "role": "Stone grey (spider, bat)",
+      "hex": "#4a4560"
+    }
+  ]
+}

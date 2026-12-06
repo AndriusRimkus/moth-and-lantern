@@ -1,0 +1,17 @@
+# scratch and tooling output
+.logs/
+.playwright-mcp/
+node_modules/
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# local secrets, just in case
+.env
+.env.*

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <radialGradient id="mote-counter-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd76a" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#f5a442" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mote-counter-core" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#fff6d6"/>
+      <stop offset=".6" stop-color="#ffd76a"/>
+      <stop offset="1" stop-color="#f5a442"/>
+    </radialGradient>
+  </defs>
+  <circle id="halo" cx="16" cy="16" r="14" fill="url(#mote-counter-halo)"/>
+  <path id="rays" d="M16 2v4M16 26v4M2 16h4M26 16h4M6 6l3 3m14 14 3 3M26 6l-3 3M9 23l-3 3" fill="none" stroke="#ffd76a" stroke-width="2" stroke-linecap="round"/>
+  <circle id="core" cx="16" cy="16" r="8" fill="url(#mote-counter-core)" stroke="#14112b" stroke-width="2"/>
+  <circle id="highlight" cx="13" cy="13" r="2" fill="#fff6d6"/>
+</svg>
